@@ -17,10 +17,8 @@ export function LoginPage() {
 
   return (
     <div className="min-h-screen bg-mesh text-white relative overflow-hidden flex items-center justify-center p-6 selection:bg-primary/30 font-sans">
-      {/* Texture Overlay */}
       <div className="absolute inset-0 z-0 opacity-[0.04] pointer-events-none bg-[url('https://grainy-gradients.vercel.app/noise.svg')] brightness-100 contrast-150" />
 
-      {/* Light Sparks */}
       <div className="absolute -top-40 -left-40 w-[600px] h-[600px] bg-yellow-200/10 rounded-full blur-[120px] pointer-events-none z-0" />
       <div className="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-primary/10 rounded-full blur-[100px] pointer-events-none z-0" />
 
@@ -31,7 +29,6 @@ export function LoginPage() {
         className="w-full max-w-lg z-10"
       >
         <div className="glass-premium p-12 rounded-[3.5rem] border border-white/5 shadow-2xl relative overflow-hidden">
-          {/* Logo */}
           <div className="flex flex-col items-center mb-12">
             <motion.div
               whileHover={{ scale: 1.1, rotate: 5 }}
@@ -85,7 +82,6 @@ export function LoginPage() {
             </button>
           </form>
 
-          {/* Social Auth */}
           <div className="mt-12 flex items-center gap-6">
             <div className="h-px bg-white/5 flex-1" />
             <span className="text-[11px] font-black uppercase tracking-[0.2em] text-white/20">or continue with</span>
@@ -122,10 +118,8 @@ export function SignupPage() {
 
   return (
     <div className="min-h-screen bg-mesh text-white relative overflow-hidden flex items-center justify-center p-6 selection:bg-primary/30 font-sans">
-      {/* Texture Overlay */}
       <div className="absolute inset-0 z-0 opacity-[0.04] pointer-events-none bg-[url('https://grainy-gradients.vercel.app/noise.svg')] brightness-100 contrast-150" />
 
-      {/* Light Sparks */}
       <div className="absolute -top-40 -left-40 w-[600px] h-[600px] bg-yellow-200/10 rounded-full blur-[120px] pointer-events-none z-0" />
       <div className="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-primary/10 rounded-full blur-[100px] pointer-events-none z-0" />
 
@@ -136,7 +130,6 @@ export function SignupPage() {
         className="w-full max-w-2xl z-10"
       >
         <div className="glass-premium p-12 rounded-[3.5rem] border border-white/5 shadow-2xl relative overflow-hidden">
-          {/* Logo */}
           <div className="flex flex-col items-center mb-12">
             <motion.div
               whileHover={{ scale: 1.1, rotate: 5 }}
